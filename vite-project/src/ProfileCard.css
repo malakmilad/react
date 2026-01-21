@@ -1,0 +1,135 @@
+body,
+html,
+#root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.profile-bg {
+    min-height: 100vh;
+    width: 100vw;
+    background: linear-gradient(180deg, #2db6e2 0%, #176bb6 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.profile-container {
+    width: 100%;
+    max-width: 600px;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-name {
+    color: #fff;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-top: 40px;
+    text-align: center;
+}
+
+.profile-title {
+    color: #fff;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.profile-icons {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.icon {
+    width: 48px;
+    height: 48px;
+    background: #fff;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+/* You can use SVGs or a library like react-icons for actual icons */
+
+.profile-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+    padding: 32px 24px;
+    width: 100%;
+    max-width: 500px;
+    margin-bottom: 32px;
+}
+
+.profile-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.profile-row:last-child {
+    border-bottom: none;
+}
+
+.label {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.add-contact-btn {
+    width: 100%;
+    max-width: 500px;
+    background: #176bb6;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 18px 0;
+    font-size: 1.2rem;
+    font-weight: 500;
+    cursor: pointer;
+    margin-bottom: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    transition: background 0.2s;
+}
+
+.add-contact-btn:hover {
+    background: #145a99;
+}
+
+/* Responsive for mobile */
+@media (max-width: 600px) {
+
+    .profile-container,
+    .profile-card,
+    .add-contact-btn {
+        max-width: 95vw;
+        padding-left: 8px;
+        padding-right: 8px;
+    }
+
+    .profile-card {
+        padding: 20px 8px;
+    }
+
+    .profile-name {
+        font-size: 1.3rem;
+    }
+
+    .profile-title {
+        font-size: 1rem;
+    }
+}
+

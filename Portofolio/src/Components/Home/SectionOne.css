@@ -1,0 +1,23 @@
+.section-one {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 400px;
+    margin-top: 50px;
+    padding: 0px 50px;
+    border-bottom: 1px solid DodgerBlue;
+}
+
+.profile {
+    width: 50%;
+    text-align: center;
+
+    /* background-color: red; */
+}
+
+.about {
+    width: 50%;
+    text-align: center;
+
+    /* background-color: blueviolet; */
+}
